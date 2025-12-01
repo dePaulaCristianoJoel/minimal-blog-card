@@ -1,0 +1,83 @@
+* {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+}
+:root {
+   /* Cores */
+   --background-btn: #F2EAFD;
+   --background: #FAFAF9;
+   --color-text-btn: #7C19EE;
+   --color-title: #20293A;
+   --color-text-1: #394150;
+   --color-border: #E5EAF0;
+
+   /* Tipografias */
+   --font-family: "Sora", sans-serif;
+   --title: 1.8rem;
+   --text-main: 1.4rem;
+   --text-footer: 1.2rem;
+   --text-btn: 1.1rem;
+}
+html {
+   font-size: 62.5%;
+}
+body {
+   background-color: var(--background);
+   font-family: var(--font-family);
+   padding-inline: 1rem;
+}
+h1 {
+   font-size: var(--title);
+}
+p {
+   font-size: var(--text-main);
+}
+footer p {
+   font-size: var(--text-footer);
+}
+img {
+   width: 100%;
+}
+.container {
+   background-color: #fff;
+   border-radius: 1.5rem;
+   box-shadow: 8px 8px 20px 0px rgba(85, 85, 85, 0.08);
+   width: min(368px, 100%);
+   margin-inline: auto;
+   margin-top: 164px;
+   
+}
+.btn {
+   background-color: var(--background-btn);
+   border: none;
+   border-radius: 30px;
+   color: var(--color-text-btn);
+   cursor: pointer;
+   display: block;
+   font-size: var(--text-btn);
+   font-weight: bold;
+   margin: 1.6rem 0;
+   padding: .6rem 1.6rem;
+   transition: background-color .4s, color .4s;
+}
+.btn:hover {
+   background-color:#8f65c0;
+   color: #fff;
+}
+.main, footer {
+   padding: 1.6rem 1.6rem 2rem 1.6rem;
+}
+.main {
+   border-bottom: 1px solid var(--color-border);
+}
+.main .titulo {
+   color: var(--color-title);
+   margin-bottom: .6rem;
+}
+.main p {
+   color: var(--color-text-1);
+}
+footer p {
+   color: var(--color-text-1);
+}
